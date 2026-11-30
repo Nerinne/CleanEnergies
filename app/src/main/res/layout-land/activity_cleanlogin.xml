@@ -7,15 +7,6 @@
     android:layout_height="match_parent"
     tools:context=".CleanLogin">
 
-    <?xml version="1.0" encoding="utf-8"?>
-    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-        xmlns:app="http://schemas.android.com/apk/res-auto"
-        xmlns:tools="http://schemas.android.com/tools"
-        android:id="@+id/cleanLogin"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        tools:context=".CleanLogin">
-
         <ImageView
             android:id="@+id/fondo1"
             android:layout_width="match_parent"
@@ -31,9 +22,9 @@
 
         <ImageView
             android:id="@+id/wave"
-            android:layout_width="80dp"
-            android:layout_height="80dp"
-            android:layout_marginTop="48dp"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
 
             android:src="@drawable/ic_wave"
             app:layout_constraintStart_toStartOf="parent"
@@ -45,7 +36,7 @@
             android:id="@+id/slogan"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="40dp"
+            android:layout_marginTop="24dp"
             android:fontFamily="@font/comfortaa_light"
             android:text="For a new tomorrow"
             android:textSize="24sp"
@@ -57,7 +48,7 @@
             android:id="@+id/user"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="40dp"
+            android:layout_marginTop="24dp"
             app:layout_constraintStart_toStartOf="@id/guideline1"
             app:layout_constraintEnd_toEndOf="@id/guideline2"
             app:layout_constraintTop_toBottomOf="@id/slogan">
@@ -92,7 +83,7 @@
             android:id="@+id/Button_login"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="40dp"
+            android:layout_marginTop="24dp"
             app:layout_constraintStart_toStartOf="@id/guideline1"
             app:layout_constraintEnd_toEndOf="@id/guideline2"
             app:layout_constraintTop_toBottomOf="@id/pw"

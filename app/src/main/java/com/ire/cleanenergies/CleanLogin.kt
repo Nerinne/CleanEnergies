@@ -20,7 +20,7 @@ class CleanLogin : AppCompatActivity() {
         }
     }
     fun openSignup(v: View){
-        val intent = Intent(this@CleanLogin, CleanLanding::class.java)
+        val intent = Intent(this@CleanLogin, CleanLanding2::class.java)
         startActivity(intent)
     }
 }

@@ -22,9 +22,11 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".CleanLanding"
+            android:name=".CleanLanding2"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.CleanLogin.ActionBar"
+            android:parentActivityName=".CleanLogin"/>
     </application>
 
 </manifest>
