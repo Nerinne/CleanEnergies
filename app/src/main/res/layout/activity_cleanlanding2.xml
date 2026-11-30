@@ -103,7 +103,7 @@
             android:layout_marginTop="40dp"
             app:layout_constraintStart_toStartOf="@id/guideline1"
             app:layout_constraintEnd_toEndOf="@id/guideline2"
-            app:layout_constraintTop_toBottomOf="@id/pw"
+            app:layout_constraintTop_toBottomOf="@id/correo"
             android:text="REGISTER"
             style="@style/BotonLogin"
             />
